@@ -479,6 +479,7 @@ Mac M1 使用 Vulnhub 等 ova 格式镜像，需要将 ova 格式转为 qcow2，
 - ENScan_GO: https://github.com/wgpsec/ENScan_GO
 - Amass: https://github.com/owasp-amass/amass
 - ApolloScanner: https://github.com/b0bac/ApolloScanner
+- oleg-x402-tools: https://x402.fored.id
 
 ### IP/域名/子域名 _IP/Domain/Subdomain_
 
